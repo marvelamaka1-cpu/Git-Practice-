@@ -1,0 +1,23 @@
+first_name= input("Enter your first_name")
+Last_name= input("Enter your Last_name")
+Age= input("Enter your Age")
+Gender= input("Enter your Gender")
+Location= input("Enter your Location")
+School= input("Enter your School")
+Level= input("What is your Level")
+Nationality= input("Enter your Nationality")
+Religion= input("What is your Religion")
+Email_Address= input("Enter your Email_Address")
+
+# Output
+
+print(first_name)
+print(Last_name)
+print(Age)
+print(Gender)
+print(Location)
+print(School)
+print(Level)
+print(Nationality)
+print(Religion)
+print(Email_Address)
